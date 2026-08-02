@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Member</title>
+    <link rel="stylesheet" href="css/edit-member.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <h2>🏠 Hostel</h2>
+
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="members.html">Members</a></li>
+                <li><a href="add-member.html">Add Member</a></li>
+                <li><a href="edit-member.html" class="active">Edit Member</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <h2>Edit Member</h2>
+
+            <form id="editForm">
+
+                <label>Full Name</label>
+                <input type="text" id="name">
+
+                <label>Gender</label>
+                <select id="gender">
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Age</label>
+                <input type="number" id="age">
+
+                <label>Phone</label>
+                <input type="text" id="phone">
+
+                <label>Email</label>
+                <input type="email" id="email">
+
+                <label>Room Number</label>
+                <input type="text" id="room">
+
+                <label>Address</label>
+                <textarea id="address"></textarea>
+
+                <button type="submit">Update Member</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="js/edit-member.js"></script>
+
+</body>
+
+</html>

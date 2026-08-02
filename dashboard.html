@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Member Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>🏠 Hostel</h2>
+
+            <ul>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="members.html">Members</a></li>
+                <li><a href="#">Rooms</a></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main">
+
+            <div class="topbar">
+                <h2>Dashboard</h2>
+                <span id="username"></span>
+            </div>
+
+            <!-- Cards -->
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Members</h3>
+                    <h1>120</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Occupied Rooms</h3>
+                    <h1>45</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Available Rooms</h3>
+                    <h1>15</h1>
+                </div>
+
+            </div>
+
+            <!-- Recent Members -->
+            <div class="table-section">
+
+                <h3>Recent Members</h3>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Room</th>
+                            <th>Phone</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>John</td>
+                            <td>101</td>
+                            <td>9876543210</td>
+                        </tr>
+
+                        <tr>
+                            <td>Maria</td>
+                            <td>102</td>
+                            <td>9876543211</td>
+                        </tr>
+
+                        <tr>
+                            <td>David</td>
+                            <td>103</td>
+                            <td>9876543212</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
