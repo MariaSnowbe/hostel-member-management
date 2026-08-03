@@ -71,3 +71,28 @@ hostel-member-management/
 │   └── sample_data.sql
 │
 └── README.md
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+✅ Project setup
+✅ server.js
+⏳ MySQL database
+⏳ Database connection (config/db.js)
+⏳ Sign Up API
+⏳ Login API
+⏳ Member CRUD APIs
+⏳ Connect frontend with backend
+⏳ Testing
