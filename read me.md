@@ -96,3 +96,32 @@ hostel-member-management/
 ⏳ Member CRUD APIs
 ⏳ Connect frontend with backend
 ⏳ Testing
+
+Frontend                    ✅ 100%
+
+Backend Setup
+├── Express                 ✅
+├── MySQL                   ✅
+├── Database Connection     ✅
+├── User Model              ✅
+├── Password Utility        ✅
+├── Auth Controller         ✅
+├── Auth Routes             ✅
+├── Register API            ✅
+└── Register API Testing    ✅
+
+Authentication
+├── Login API               ⏳ Next
+├── JWT Authentication      ⏳ Pending
+
+Members
+├── Add Member API          ⏳ Pending
+├── View Members API        ⏳ Pending
+├── Update Member API       ⏳ Pending
+├── Delete Member API       ⏳ Pending
+
+Frontend Integration
+├── Sign Up                 ⏳ Pending
+├── Login                   ⏳ Pending
+├── Dashboard               ⏳ Pending
+└── Members                 ⏳ Pending

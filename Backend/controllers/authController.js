@@ -5,6 +5,7 @@ const { hashPassword, comparePassword } = require("../utils/password");
 // Register User
 // ======================
 const registerUser = async (req, res) => {
+    console.log(req.body);
 
     try {
 
