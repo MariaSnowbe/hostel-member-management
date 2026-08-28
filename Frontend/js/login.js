@@ -1,29 +1,48 @@
 const loginForm = document.getElementById("loginForm");
 
-loginForm.addEventListener("submit", function (e) {
-
+loginForm.addEventListener("submit", async function (e) {
     e.preventDefault();
 
     const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value;
 
-    const user = JSON.parse(localStorage.getItem("user"));
-
-    if (!user) {
-        alert("No account found. Please sign up first.");
+    if (!email || !password) {
+        alert("Please fill in all fields.");
         return;
     }
 
-    if (email === user.email && password === user.password) {
+    try {
+        const response = await fetch("http://localhost:5000/api/auth/login", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                email: email,
+                password: password
+            })
+        });
 
-        alert("Login Successful!");
+        const data = await response.json();
 
-        window.location.href = "dashboard.html";
+        if (response.ok) {
 
-    } else {
+            // Store JWT token
+            localStorage.setItem("token", data.token);
 
-        alert("Invalid Email or Password");
+            // Store user information
+            localStorage.setItem("user", JSON.stringify(data.user));
 
+            alert("Login Successful!");
+
+            window.location.href = "dashboard.html";
+
+        } else {
+            alert(data.message || "Invalid Email or Password");
+        }
+
+    } catch (error) {
+        console.error("Login error:", error);
+        alert("Unable to connect to the server.");
     }
-
 });

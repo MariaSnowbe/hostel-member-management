@@ -1,6 +1,6 @@
 const form = document.getElementById("signupForm");
 
-form.addEventListener("submit", function (e) {
+form.addEventListener("submit", async function (e) {
     e.preventDefault();
 
     const name = document.getElementById("name").value.trim();
@@ -18,16 +18,30 @@ form.addEventListener("submit", function (e) {
         return;
     }
 
-    // Temporary local storage (replace with backend API later)
-    const user = {
-        name,
-        email,
-        password
-    };
+    try {
+        const response = await fetch("http://localhost:5000/api/auth/register", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                full_name: name,
+                email: email,
+                password: password
+            })
+        });
 
-    localStorage.setItem("user", JSON.stringify(user));
+        const data = await response.json();
 
-    alert("Registration successful!");
+        if (response.ok) {
+            alert("Registration successful!");
+            window.location.href = "login.html";
+        } else {
+            alert(data.message || "Registration failed.");
+        }
 
-    window.location.href = "login.html";
+    } catch (error) {
+        console.error("Registration error:", error);
+        alert("Unable to connect to the server.");
+    }
 });
